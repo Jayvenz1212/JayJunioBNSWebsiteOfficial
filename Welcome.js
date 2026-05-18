@@ -1,3 +1,3 @@
 function goToShop(){
-    window.location.href = "shop.html";
+    window.location.href = "Shop.html";
 }
